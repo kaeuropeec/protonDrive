@@ -1,4 +1,4 @@
-# gdal.netcore [![Mentioned in Awesome Geospatial](https://raw.githubusercontent.com/sindresorhus/awesome/main/media/mentioned-badge.svg)](https://github.com/sacridini/Awesome-Geospatial) [![Made in Ukraine](https://img.shields.io/badge/made_in-Ukraine-ffd700.svg?labelColor=0057b7)](https://stand-with-ukraine.pp.ua) ![Build](https://img.shields.io/github/actions/workflow/status/MaxRev-Dev/gdal.netcore/main.yml?branch=main&link=https%3A%2F%2Fgithub.com%2FMaxRev-Dev%2Fgdal.netcore%2Factions%2Fworkflows%2Fmain.yml)
+# george
 
 
 A simple (as is) build engine of [GDAL](https://gdal.org/) library for [.NET](https://dotnet.microsoft.com/download). 
@@ -193,11 +193,11 @@ To start building for a specific runtime, see the **README.md** in a respective 
 ## FAQ
 
 #### Q: Packages does not work on CentOS 7, Ubuntu 18.04
-A: These are old distros and are out of support (EOL). Use docker (see [this Dockerfile](tests/MaxRev.Gdal.Core.Tests/Dockerfile) how to package your app) or a newer distro (GLIBC 2.31+). Packages for older systems are difficult to maintain. From 3.6.x version the Debian 11 distro is used. See [this](https://github.com/MaxRev-Dev/gdal.netcore/issues/87#issuecomment-1377995387) for more info.
+A: These are old distros and are out of support (EOL). Use docker (see [this Dockerfile](tests/MaxRev.Gdal.Core.Tests/Dockerfile) how to package your app) or a newer distro (GLIBC 2.31+). Packages for older systems are difficult to maintain. From 3.6.x version the Debian 11 distro is used. See [this](https://github.com/MaxRev-Dev/george/issues/87#issuecomment-1377995387) for more info.
 
 #### Q: Can I compile it on Ubuntu or another Unix-based system?
 
-A: Yes, you can (see [unix](/unix/) folder for readme). All you have to do, is to choose one of the latest distros like Ubuntu 22.04 or Debian 11 (recommended). From the 3.6.x version the Debian 11 distro is used by default. It was changed because of EOL of the previous distro (see answer above). Prior to 3.6.x version packages were built on CentOS - glibc of version 2.17. It's the lowest version [(in my opinion)](https://github.com/MaxRev-Dev/gdal.netcore/issues/1#issuecomment-522817778) that suits all common systems (Ubuntu, Debian, Fedora).
+A: Yes, you can (see [unix](/unix/) folder for readme). All you have to do, is to choose one of the latest distros like Ubuntu 22.04 or Debian 11 (recommended). From the 3.6.x version the Debian 11 distro is used by default. It was changed because of EOL of the previous distro (see answer above). Prior to 3.6.x version packages were built on CentOS - glibc of version 2.17. It's the lowest version [(in my opinion)](https://github.com/MaxRev-Dev/george/issues/1#issuecomment-522817778) that suits all common systems (Ubuntu, Debian, Fedora).
 
 #### Q: Projections are not working as expected
 A: This package only contains the [`proj.db` database](https://proj.org/resource_files.html#proj-db). Make sure you have installed `proj-data` package. It contains aditional grid shifts and other data required for projections. Add path to your data folder with `MaxRev.Gdal.Core.Proj.Configure()`. See [this](https://proj.org/resource_files.html) for more info.
@@ -207,7 +207,7 @@ A: This is related to the previous package versions (prior to 3.7.0). From 3.7.0
 
 #### Q: Missing {some} drivers, can you add more?
 
-A: Feel free to contribute and I will help you you to add them. Here's the my additional [answer](https://github.com/MaxRev-Dev/gdal.netcore/issues/8#issuecomment-569864199).
+A: Feel free to contribute and I will help you you to add them. Here's the my additional [answer](https://github.com/MaxRev-Dev/george/issues/8#issuecomment-569864199).
 
 #### Q: GDAL functions are not working as expected
 
@@ -215,7 +215,7 @@ A: Try to search an [issue on github](https://github.com/OSGeo/gdal/issues). In 
 
 #### Q: Some types throw exceptions from SWIG on Windows
 
-A: Yes, currently there are [some redundant](https://github.com/MaxRev-Dev/gdal.netcore/issues/11) types in OGR namespace. This will be fixed in the next builds.
+A: Yes, currently there are [some redundant](https://github.com/MaxRev-Dev/george/issues/11) types in OGR namespace. This will be fixed in the next builds.
 
 #### Q: In some methods performance is slower on Unix 
 
@@ -223,7 +223,7 @@ A: Apparently, it's not a fault of the build engine. I did not face this issue a
 
 #### Q: OSGeo.OGR.SpatialReference throws System.EntryPointNotFoundException exception
 
-A: That's a problem with swig bindings. Please, use **SpatialReference** type from **OSR** namespace. More info [here](https://github.com/MaxRev-Dev/gdal.netcore/issues/2#issuecomment-539716268) and [here](https://github.com/MaxRev-Dev/gdal.netcore/issues/11#issuecomment-651465581).
+A: That's a problem with swig bindings. Please, use **SpatialReference** type from **OSR** namespace. More info [here](https://github.com/MaxRev-Dev/george/issues/2#issuecomment-539716268) and [here](https://github.com/MaxRev-Dev/george/issues/11#issuecomment-651465581).
 
 #### Q: Packages does not work on MacOS Catalina or lower
 
